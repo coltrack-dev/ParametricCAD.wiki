@@ -14,4 +14,4 @@ Implemented areas include:
 | BIM | Optional IfcOpenShell import, BIM Navigator, read-only BIM Inspector |
 | Persistence | Native ZIP-compatible `.pcad`, legacy JSON loading, feature visibility and saved views |
 
-Feature availability in the menus and persistence registry is not identical for every advanced class. Check [Parametric Model](../Architecture/Parametric-Model) before using a class in an automated workflow.
+Feature availability in the menus and persistence registry is not identical for every advanced class. Check [Parametric Model](Parametric-Model) before using a class in an automated workflow.

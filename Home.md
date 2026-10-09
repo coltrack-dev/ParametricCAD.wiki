@@ -4,13 +4,13 @@ ParametricCAD is a C++20 desktop parametric CAD application built with Qt 6 and 
 
 ## Start here
 
-- [Features](Getting-Started/Features)
-- [Quick Start](Getting-Started/Quick-Start)
-- [Installation](Getting-Started/Installation)
-- [Building on Linux](Getting-Started/Building-on-Linux)
-- [User Interface](Getting-Started/User-Interface)
-- [Creating Sketches](User-Guide/Creating-Sketches)
-- [Saving and Loading Projects](User-Guide/Saving-and-Loading-Projects)
+- [Features](Features)
+- [Quick Start](Quick-Start)
+- [Installation](Installation)
+- [Building on Linux](Building-on-Linux)
+- [User Interface](User-Interface)
+- [Creating Sketches](Creating-Sketches)
+- [Saving and Loading Projects](Saving-and-Loading-Projects)
 
 ## Architecture
 
@@ -32,6 +32,6 @@ flowchart LR
 
 ## Status boundary
 
-Primitive modeling, Sketch, profile operations, visibility management, undo/redo, project persistence, and optional IFC import are implemented. Exact UI and persistence coverage varies by feature; consult [Features](Getting-Started/Features) and the individual guide pages before relying on an advanced feature in production.
+Primitive modeling, Sketch, profile operations, visibility management, undo/redo, project persistence, and optional IFC import are implemented. Exact UI and persistence coverage varies by feature; consult [Features](Features) and the individual guide pages before relying on an advanced feature in production.
 
 The repository documentation is authoritative for current behavior. Planned items in the repository [Roadmap](https://github.com/coltrack-dev/ParametricCAD/blob/main/docs/ROADMAP.md) are not presented here as completed functionality.
